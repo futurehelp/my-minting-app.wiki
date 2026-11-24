@@ -1,4 +1,4 @@
-# Just Peachy — Pioneer Evidence (2024)
+# Just Peachy - Pioneer Evidence (2024)
 
 ## Overview
 
@@ -9,8 +9,8 @@ This page records evidence from the public repository and demo. It does not clai
 ## Timeline
 
 - **February 27, 2024:** The repository's initial commit was created.
-- **February 23–March 2, 2024:** ETHDenver 2024 BUIDLathon build window.
-- **March 1–2, 2024:** Drew and Jeremy commits added minting, NFT gallery, IPFS uploads, smart-contract updates, pixel-art generation, and DALL·E integration.
+- **February 23-March 2, 2024:** ETHDenver 2024 BUIDLathon build window.
+- **March 1-2, 2024:** Drew and Jeremy commits added minting, NFT gallery, IPFS uploads, smart-contract updates, pixel-art generation, and DALL·E integration.
 - **March 2, 2024, 11:51 PM:** Drew's Loom demo, “Building the Future of Work,” was recorded.
 - **March 12, 2024:** Cognition publicly announced Devin.
 - **November 25, 2024:** Anthropic publicly released the Model Context Protocol (MCP).
@@ -40,9 +40,9 @@ This page records evidence from the public repository and demo. It does not clai
 
 ## Contributors
 
-- **Talisha White** — credited project contributor.
-- **Drew Raines** — Loom owner and repository contributor (Git identity: `drew <sxswfuture@gmail.com>`).
-- **Jeremy Meyers** — credited project contributor; repository commits use the identity Jeremy Meyer (`jeremypatrickmeyer@gmail.com`).
+- **Talisha White** - credited project contributor.
+- **Drew Raines** - Loom owner and repository contributor (Git identity: `drew <sxswfuture@gmail.com>`).
+- **Jeremy Meyers** - credited project contributor; repository commits use the identity Jeremy Meyer (`jeremypatrickmeyer@gmail.com`).
 
 ## Evidence standard
 
