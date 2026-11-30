@@ -2,7 +2,7 @@
 
 ## Overview
 
-Just Peachy was a creator-focused AI/Web3 project associated with **Talisha White, Drew Raines, and Jeremy Meyers**. The surviving public artifacts document a prompt-driven workflow connecting LLM generation, specialized tools, decentralized storage, NFT minting, and blockchain deployment.
+Just Peachy began in 2023 as a platform for **Digital Workers**, software agents with orchestration, infrastructure, and tool integrations. In February 2024, the team used that technology to build a separate hackathon prototype for ETHDenver 2024. The project was associated with **Talisha White, Drew Raines, and Jeremy Meyers**.
 
 This page records evidence from the public repository and demo. It does not claim that Just Peachy was the first MCP server globally; formal MCP was publicly released by Anthropic in November 2024. The evidence supports an early **pre-Devin, pre-MCP tool-connected agent architecture**.
 
